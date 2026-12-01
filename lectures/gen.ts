@@ -96,8 +96,8 @@ export const LECTURE_SPECS = [
   { spec: STRUCTURAL_RECURSION                                  , id: "f26_lec_22_transfer"   , deadline: DateTime.fromISO("2026-11-23", {zone: "America/Detroit"}).plus({hours: 12, minutes: 0, seconds: 0}) },
   { spec: BINARY_SEARCH_TREES                                   , id: "f26_lec_23"            , deadline: DateTime.fromISO("2026-11-30", {zone: "America/Detroit"}).plus({hours: 23, minutes: 59, seconds: 59}) },
   { spec: BINARY_SEARCH_TREES                                   , id: "f26_lec_23_transfer"   , deadline: DateTime.fromISO("2026-11-30", {zone: "America/Detroit"}).plus({hours: 12, minutes: 0, seconds: 0}) },
-  { spec: EXCEPTIONS                                            , id: "f26_lec_24"            , deadline: DateTime.fromISO("2026-12-2", {zone: "America/Detroit"}).plus({hours: 23, minutes: 59, seconds: 59}) },
-  { spec: EXCEPTIONS                                            , id: "f26_lec_24_transfer"   , deadline: DateTime.fromISO("2026-12-2", {zone: "America/Detroit"}).plus({hours: 12, minutes: 0, seconds: 0}) },
+  { spec: EXCEPTIONS                                            , id: "f26_lec_24"            , deadline: DateTime.fromISO("2026-12-02", {zone: "America/Detroit"}).plus({hours: 23, minutes: 59, seconds: 59}) },
+  { spec: EXCEPTIONS                                            , id: "f26_lec_24_transfer"   , deadline: DateTime.fromISO("2026-12-02", {zone: "America/Detroit"}).plus({hours: 12, minutes: 0, seconds: 0}) },
 ].map((lec, i) => {
   let spec = CUSTOMIZE(lec.spec, {
     exam_id: lec.id,
