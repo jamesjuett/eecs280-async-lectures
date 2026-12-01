@@ -44,6 +44,19 @@ In many programming languages, **exceptions** are the tool of choice to connect 
   allow_clientside_content: true,
   sections: [
     {
+      section_id: "section_22_0",
+      title: "EECS 285 Announcement",
+      mk_description: dedent`
+        Before we begin, I'm sharing an announcement about EECS 285, a course you may be interested in taking:
+
+        <div style="text-align: center">
+          <img style="width: 650px;" src="assets/eecs285.png" />
+        </div>
+        <br />
+      `,
+      questions: [],
+    },
+    {
       section_id: "section_22_1",
       title: "Error Detection and Handling",
       mk_description: dedent`
